@@ -46,6 +46,7 @@ Głównymi ograniczeniami w projekcie są budżet, ograniczony czas realizacji, 
 - **Alicja Macutkiewicz:** Python, PHP, SQL; tworzenie skryptów do automatyzacji i przetwarzania danych; komunikacja szeregowa przez UART i bibliotekę pySerial; znajomość interfejsów SPI i I2C; podstawy komunikacji TCP/IP; konfiguracja środowiska Linux i diagnostyka transmisji danych.
 - **Weronika Marszalik:** C, Python i asembler x86; modelowanie i symulacja trajektorii lotu rakiet; przetwarzanie danych telemetrycznych z czujników IMU i barometrów; implementacja sieci GRU w PyTorch; łączenie modeli neuronowych z modelami fizycznymi i metodą numeryczną RK4; analiza błędów predykcji i wizualizacja wyników; HTML i CSS.
 
+**![przedstawienie zespolu na platrofrmie Discord](https://github.com/AlnandoFeronso/HUBA/blob/main/wiki/photos/discord_act.png)**
 ### 4. Komunikacja w zespole i z interesariuszami
 
 Podstawowym narzędziem komunikacji w zespole będzie Discord, wykorzystywany do bieżącej wymiany informacji, zgłaszania problemów oraz prowadzenia rozmów głosowych. Dokumentacja i materiały projektowe będą przechowywane we wspólnym repozytorium dostępnym dla wszystkich członków zespołu. Do planowania, przydzielania i monitorowania zadań będzie wykorzystywany system Jira.
@@ -73,8 +74,8 @@ W projekcie zostaną wykorzystane narzędzia wspierające komunikację w zespole
    - Synteza projektu: AMD Vivado lub Intel Quartus Prime (zależnie od zastosowanego sprzętu).
 6. **Testowanie:** Wykorzystany zostanie testbench napisany w Verilogu do automatycznego sprawdzania wyników symulacji.
 ### 6. Zrzuty Ekranu:
-
-
+![Osoby dodane do repozytorium](https://github.com/AlnandoFeronso/HUBA/blob/main/wiki/photos/github_collaborators.png)
+![Repozytorioum na platfromie github](https://github.com/AlnandoFeronso/HUBA/blob/main/wiki/photos/github_main_page.png)
 ---
 
 <p align="center"><sub><strong>HUBA</strong> &middot; Licensed under the Apache License 2.0 &middot; see the <code>LICENSE</code> file in the repository root</sub></p>
