@@ -49,7 +49,7 @@ Głównymi ograniczeniami w projekcie są budżet, ograniczony czas realizacji, 
 **![przedstawienie zespolu na platrofrmie Discord](https://github.com/AlnandoFeronso/HUBA/blob/main/wiki/photos/discord_act.png)**
 ### 4. Komunikacja w zespole i z interesariuszami
 
-Podstawowym narzędziem komunikacji w zespole będzie Discord, wykorzystywany do bieżącej wymiany informacji, zgłaszania problemów oraz prowadzenia rozmów głosowych. Dokumentacja i materiały projektowe będą przechowywane we wspólnym repozytorium dostępnym dla wszystkich członków zespołu. Do planowania, przydzielania i monitorowania zadań będzie wykorzystywany system Jira.
+Podstawowym narzędziem komunikacji w zespole będzie Discord, wykorzystywany do bieżącej wymiany informacji, zgłaszania problemów oraz prowadzenia rozmów głosowych. Dokumentacja i materiały projektowe będą przechowywane we wspólnym repozytorium dostępnym dla wszystkich członków zespołu. Do planowania, przydzielania i monitorowania zadań będzie wykorzystywany system Github Projects.
 
 Spotkania całego zespołu będą odbywać się raz w tygodniu na Discordzie, w stałym terminie uzgodnionym przez wszystkich członków. Podczas spotkań omawiane będą prace wykonane w poprzednim tygodniu, napotkane trudności i postęp względem harmonogramu. Następnie zespół ustala zadania na kolejny tydzień, osoby odpowiedzialne za ich realizację oraz terminy wykonania. Zadania będą zapisywane w GitHub Projects, a ich status będzie aktualizowany na bieżąco przez osoby odpowiedzialne. Najważniejsze ustalenia będą również zapisywane na kanale projektowym. W razie potrzeby organizowane będą dodatkowe konsultacje w mniejszych grupach.
 
