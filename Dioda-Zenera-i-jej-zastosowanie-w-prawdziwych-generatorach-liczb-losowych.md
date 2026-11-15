@@ -19,7 +19,11 @@ Według tego [linku](https://docs.espressif.com/projects/esp-idf/en/stable/esp32
 Zanim jakiś generator zostanie wykorzystany w docelowym produkcie powinien zostać przetestowany pod kątem entropii i innych wskaźników probabilistycznych. Dlatego sugeruję najpierw przygotowanie środowiska testowego dla generatorów z testami które nas interesują, a później przystąpienie do implementacji wybranych generatorów, ich testów i wybrania najlepszego.
 
 https://csrc.nist.gov/pubs/sp/800/90/b/final
+
 https://www.random.org/analysis/
+
 https://github.com/stevenang/randomness_testsuite/tree/master
+
 https://www.aegissemi.com/post/understanding-trng-nist-standards-a-complete-guide-to-the-15-statistical-tests-for-true-random-numb
+
 https://github.com/rurban/dieharder?tab=readme-ov-file
