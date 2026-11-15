@@ -10,6 +10,8 @@ Aby rozkład jedynek i zer był równy powinien zostać zastosowany [ekstraktor 
 
 [Inna propozycja generatora](https://elportal.pl/projekty/audio-wideo/882-prosty-tani-generator-szumu-bialego)
 
+[Kolejna propozycja (na stronie 118)](https://www.analog.com/media/en/technical-documentation/application-notes/an87f.pdf)
+
 # ESP32
 Według tego [linku](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/random.html) możliwe jest tworzenie TRNG za pomocą ESP32.
 
